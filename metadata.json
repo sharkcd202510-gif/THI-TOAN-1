@@ -1,0 +1,6 @@
+{
+  "name": "Toán Lớp 1",
+  "description": "Ứng dụng ôn tập và làm bài kiểm tra Toán lớp 1 học kì 1 (phạm vi 0-10) hoàn toàn offline với tương tác chạm vui nhộn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

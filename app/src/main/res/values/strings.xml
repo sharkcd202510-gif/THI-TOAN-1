@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Toán Lớp 1</string>
+    <string name="home_subtitle">Học kì 1 • Phạm vi 0 – 10</string>
+    <string name="btn_take_exam">LÀM ĐỀ KIỂM TRA</string>
+    <string name="btn_take_exam_sub">12 câu tổng hợp đủ các dạng</string>
+    <string name="btn_practice_topics">LUYỆN THEO DẠNG</string>
+    <string name="btn_practice_topics_sub">Chọn từng dạng toán bé thích</string>
+    <string name="btn_star_board">BẢNG SAO CỦA BÉ</string>
+    <string name="btn_star_board_sub">Xem lại điểm và sao đã đạt</string>
+    <string name="btn_prev_question">Câu trước</string>
+    <string name="btn_next_question">Câu tiếp</string>
+    <string name="btn_check_answer">KIỂM TRA</string>
+    <string name="btn_checked_done">ĐÃ KIỂM TRA</string>
+    <string name="btn_submit_exam">NỘP BÀI</string>
+    <string name="btn_retry_wrong">LÀM LẠI CÂU SAI</string>
+    <string name="btn_back_home">VỀ TRANG CHỦ</string>
+    <string name="btn_new_exam">LÀM ĐỀ MỚI</string>
+    <string name="btn_true">ĐÚNG</string>
+    <string name="btn_false">SAI</string>
+    <string name="btn_clear">Xoá</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_toggle_music_on">Bật nhạc nền</string>
+    <string name="cd_toggle_music_off">Tắt nhạc nền</string>
+    <string name="cd_hero_illustration">Hình minh họa Toán lớp 1 vui nhộn</string>
+</resources>
